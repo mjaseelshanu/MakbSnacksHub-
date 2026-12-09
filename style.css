@@ -71,7 +71,7 @@ em { font-style: normal; color: var(--orange); }
 /* Hero */
 .hero { position: relative; min-height: 100vh; display: flex; align-items: center; color: #fff; overflow: hidden; }
 .hero-bg, .why-bg { position: absolute; inset: 0; background: linear-gradient(135deg, #5a2c10, #351707) center/cover no-repeat; }
-.hero-bg { background-image: url('assets/images/hero.jpg'), linear-gradient(135deg, #5a2c10, #351707); animation: zoom 18s ease-out forwards; }
+.hero-bg { background-image: url('hero.jpg'), linear-gradient(135deg, #5a2c10, #351707); animation: zoom 18s ease-out forwards; }
 @keyframes zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
 .hero-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(30,12,3,.88) 0%, rgba(30,12,3,.55) 55%, rgba(30,12,3,.3) 100%); }
 .hero-content { position: relative; max-width: 1240px; padding-top: 90px; }
@@ -117,7 +117,7 @@ em { font-style: normal; color: var(--orange); }
 
 /* Why */
 .why { position: relative; padding: clamp(80px, 10vw, 130px) 0; color: #fff; overflow: hidden; }
-.why-bg { background-image: url('assets/images/bakery-interior.jpg'), linear-gradient(135deg, #2a1204, #4a2410); }
+.why-bg { background-image: url('bakery-interior.jpg'), linear-gradient(135deg, #2a1204, #4a2410); }
 .why-overlay { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,8,2,.92) 0%, rgba(20,8,2,.8) 45%, rgba(20,8,2,.6) 100%); }
 .why-grid { position: relative; display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; align-items: center; }
 .why-title h2 { color: #fff; font-size: clamp(2.2rem, 4.6vw, 3.6rem); margin-top: 20px; }
@@ -445,8 +445,8 @@ em { font-style: normal; color: var(--orange); }
 /* About + Why Us body text: Lato 16/400/26 */
 .about-text p, .benefit p { font-family: Lato, sans-serif; font-size: 16px; font-weight: 400; line-height: 26px; }
 
-/* Stats numbers: Carre by Diogene (add Carre.ttf / Carre.woff2 to assets/fonts/) */
-@font-face { font-family: 'Carre'; src: local('Carre'), url('assets/fonts/Carre.woff2') format('woff2'), url('assets/fonts/Carre.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
+/* Stats numbers: Carre by Diogene (add Carre.ttf / Carre.woff2 to ) */
+@font-face { font-family: 'Carre'; src: local('Carre'), url('Carre.woff2') format('woff2'), url('Carre.ttf') format('truetype'); font-weight: normal; font-style: normal; font-display: swap; }
 .stat-num { font-family: 'Carre', Lato, sans-serif; font-weight: 400; }
 
 /* Hero tagline "Every Bite tells a story": Lato 16 / 500 / 16 / 1px */
